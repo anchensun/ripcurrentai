@@ -20,11 +20,22 @@
         "RipCurrent AI is an independent advisory practice helping academic groups, domain startups, and industry teams turn peer-reviewed machine learning into practical, deployable vertical applications—across management science & corporate analytics, environmental sensing, speech, and biomedical data.",
       "hero.ctaPrimary": "Start a conversation",
       "hero.ctaSecondary": "Practice areas",
+      "collab.label": "Academic collaborators from",
+      "collab.b1Inst": "SJTU",
+      "collab.b1Unit": "Antai",
+      "collab.b2Inst": "Yale",
+      "collab.b2Unit": "SoA",
+      "collab.b3Inst": "Stanford",
+      "collab.b3Unit": "MS&E",
+      "collab.b4Inst": "U of Miami",
+      "collab.b4Unit": "CoE",
+      "collab.footnote":
+        "Independent research collaborations with individual scholars; no institutional affiliation or endorsement is implied.",
       "practice.label": "Practice Areas",
       "practice.c1Tag": "01 · Management & Governance",
       "practice.c1Title": "AI for Management Science & Corporate Analytics",
       "practice.c1Body":
-        "Corporate disclosure and ESG analytics, strategic management and operations decision modeling, market and stakeholder text mining, and knowledge-driven intelligence—grounded in ongoing academic collaborations with scholars at Shanghai Jiao Tong University’s Antai College of Economics and Management (SJTU Antai).",
+        "Corporate disclosure and ESG analytics, strategic management and operations decision modeling, market and stakeholder text mining, and knowledge-driven intelligence—grounded in peer-reviewed management research and practical deployment.",
       "practice.c2Tag": "02 · Natural & Built Environment",
       "practice.c2Title": "Coastal, Climate & Sustainability AI",
       "practice.c2Body":
@@ -43,7 +54,7 @@
       "research.p1":
         "Nearshore computer vision & manifold learning—the research origin behind the RipCurrent AI name.",
       "research.p2":
-        "Joint management research with SJTU Antai scholars—hybrid NLP & LLM analytics across 7,858 global corporate sustainability reports in five major sectors.",
+        "Cross-sector hybrid NLP & LLM analytics across 7,858 global corporate sustainability reports spanning five major smart-service industries.",
       "research.p3":
         "End-to-end audio classification & ASR pipeline validated against human experts and scaled across 1,592+ hours of classroom recordings.",
       "research.p4":
@@ -53,7 +64,7 @@
       "research.p6":
         "Production-grade catastrophe risk software engineering for public insurance loss projection.",
       "research.p7":
-        "Management analytics collaboration with SJTU Antai scholars developing data-mining methods and strategic models for corporate ESG evolution.",
+        "Data-mining methods and strategic modeling analyzing longitudinal evolutionary trends in corporate ESG reporting.",
       "principal.label": "Principal",
       "principal.name": "Anchen Sun, Ph.D.",
       "principal.role": "Founder & Principal",
@@ -61,7 +72,7 @@
       "principal.linkHome": "Homepage ↗",
       "principal.linkScholar": "Google Scholar ↗",
       "principal.bio1":
-        "Anchen Sun holds a Ph.D. and M.S. in Electrical and Computer Engineering and a B.S. in Marine Science and Computer Science (Minor in Mathematics) from the University of Miami. His academic portfolio encompasses 28 peer-reviewed papers, preprints, and conference presentations spanning management analytics—in long-standing collaboration with scholars at SJTU Antai College of Economics and Management—as well as environmental computer vision, bioinformatics, computational psychology, and catastrophe risk modeling.",
+        "Anchen Sun holds a Ph.D. and M.S. in Electrical and Computer Engineering and a B.S. in Marine Science and Computer Science (Minor in Mathematics) from the University of Miami. His academic portfolio encompasses 28 peer-reviewed papers, preprints, and conference presentations spanning management analytics, environmental computer vision, bioinformatics, computational psychology, and catastrophe risk modeling.",
       "principal.bio2":
         "Recognitions include the Eliahu I. and Joyce Jury Award for Best ECE Graduate (2024), Finalist in the EPIC 2025 Pitch and Innovation Challenge, the CogSci 2025 Disciplinary Diversity & Integration Award, and a University of Miami Frost IDSC Fellowship.",
       "principal.cred1": "Ph.D. ECE · Univ. of Miami",
@@ -90,11 +101,22 @@
         "RipCurrent AI 是一家独立运营的应用 AI 咨询机构，协助科研团队、垂直领域初创企业与行业团队，将经同行评议的机器学习方法转化为务实、可部署的专业应用——聚焦管理科学与企业分析、海岸与环境感知、语音及生物医学等领域。",
       "hero.ctaPrimary": "联系洽谈",
       "hero.ctaSecondary": "了解业务领域",
+      "collab.label": "学术合作伙伴来自",
+      "collab.b1Inst": "上海交通大学",
+      "collab.b1Unit": "安泰 Antai",
+      "collab.b2Inst": "耶鲁大学",
+      "collab.b2Unit": "SoA",
+      "collab.b3Inst": "斯坦福大学",
+      "collab.b3Unit": "MS&E",
+      "collab.b4Inst": "迈阿密大学",
+      "collab.b4Unit": "CoE",
+      "collab.footnote":
+        "仅指与上述院系学者的独立学术合作，不代表任何高校或院系的隶属、赞助或背书关系。",
       "practice.label": "业务领域",
       "practice.c1Tag": "01 · 管理科学与公司治理",
       "practice.c1Title": "管理科学、公司治理与企业分析 AI",
       "practice.c1Body":
-        "依托与上海交通大学安泰经济与管理学院（SJTU Antai）学者长期合作形成的学术研究基础，提供企业 ESG 与信息披露分析、战略与运营决策建模、市场与利益相关方文本挖掘及知识管理驱动的智能分析落地。",
+        "提供企业 ESG 与信息披露分析、战略与运营决策建模、市场与利益相关方文本挖掘及知识驱动的智能分析落地，将管理学实证研究转化为可复用的分析框架与决策工具。",
       "practice.c2Tag": "02 · 自然与建成环境",
       "practice.c2Title": "海岸、气候与可持续发展 AI",
       "practice.c2Body":
@@ -113,7 +135,7 @@
       "research.p1":
         "基于近岸无人机视频的离岸流检测与球面流形学习——也是 RipCurrent AI 品牌名称的学术渊源。",
       "research.p2":
-        "与上海交通大学安泰经济与管理学院学者合作的管理学研究，结合自然语言处理与大语言模型，对覆盖五大行业的 7,858 份全球企业可持续发展报告开展跨行业演化分析。",
+        "结合自然语言处理与大语言模型，对覆盖五大智慧服务行业的 7,858 份全球企业可持续发展报告开展跨行业演化分析。",
       "research.p3":
         "端到端音频分类与自动语音识别（ASR）流程，经人工专家验证，并规模化应用于超过 1,592 小时的真实课堂录音。",
       "research.p4":
@@ -123,7 +145,7 @@
       "research.p6":
         "服务于公共保险损失预测的巨灾风险软件工程，构建可实际投产的飓风损失评估系统。",
       "research.p7":
-        "与上海交通大学安泰经济与管理学院学者合作的管理分析研究，构建面向企业 ESG 报告演化趋势的数据挖掘方法与战略分析模型。",
+        "面向企业 ESG 报告长期演化趋势的数据挖掘方法与战略分析模型研究。",
       "principal.label": "首席顾问",
       "principal.name": "孙安辰博士",
       "principal.role": "创始人兼首席顾问",
@@ -131,7 +153,7 @@
       "principal.linkHome": "个人学术主页 ↗",
       "principal.linkScholar": "Google Scholar ↗",
       "principal.bio1":
-        "孙安辰获迈阿密大学电气与计算机工程博士与硕士学位，以及海洋科学与计算机科学双专业学士学位（辅修数学）。其学术成果涵盖同行评议论文、预印本及会议报告共 28 项，与上海交通大学安泰经济与管理学院学者长期合作开展管理科学与企业分析研究，研究方向亦涉及环境计算机视觉、生物信息学、计算心理学与巨灾风险建模。",
+        "孙安辰获迈阿密大学电气与计算机工程博士与硕士学位，以及海洋科学与计算机科学双专业学士学位（辅修数学）。其学术成果涵盖同行评议论文、预印本及会议报告共 28 项，研究方向跨越管理科学与企业分析、环境计算机视觉、生物信息学、计算心理学与巨灾风险建模。",
       "principal.bio2":
         "曾获多项学术与创新荣誉，包括 2024 年迈阿密大学电气与计算机工程系最佳研究生奖（Eliahu I. and Joyce Jury Award）、EPIC 2025 路演与创新挑战赛决赛入围、CogSci 2025 学科多样性与融合奖，以及迈阿密大学 Frost 数据科学与计算研究所研究奖学金（IDSC Fellowship）。",
       "principal.cred1": "迈阿密大学 ECE 博士",
