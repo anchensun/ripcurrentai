@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -32,63 +32,71 @@
       </a>
 
       <nav class="nav" aria-label="Primary">
-        <a href="#practice">Practice</a>
-        <a href="#research">Research</a>
-        <a href="#principal">Principal</a>
-        <a href="#contact">Contact</a>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
-          <span class="theme-dot" aria-hidden="true"></span>
-        </button>
+        <a href="#practice" data-i18n="nav.practice">Practice</a>
+        <a href="#research" data-i18n="nav.research">Research</a>
+        <a href="#principal" data-i18n="nav.principal">Principal</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang-choice="en" aria-pressed="true">EN</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-choice="zh" aria-pressed="false">中文</button>
+          </div>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+            <span class="theme-dot" aria-hidden="true"></span>
+          </button>
+        </div>
       </nav>
     </div>
   </header>
 
   <main id="top">
     <section class="hero container">
-      <p class="eyebrow">Applied AI Research &amp; Domain Deployment</p>
-      <h1 class="hero-title">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Applied AI Research &amp; Domain Deployment</p>
+      <h1 class="hero-title" data-i18n-html="hero.title">
         Domain-grounded AI,<br />
         from research to <em>real-world use</em>.
       </h1>
-      <p class="hero-subtitle">
+      <p class="hero-subtitle" data-i18n="hero.subtitle">
         RipCurrent AI is an independent advisory practice helping scientific groups, domain startups, and industry teams turn peer-reviewed machine learning into practical, deployable vertical applications—across coastal &amp; environmental sensing, sustainability analytics, speech, and biomedical data.
       </p>
       <div class="hero-actions">
         <a class="btn-primary" href="#contact">
-          Start a conversation
+          <span data-i18n="hero.ctaPrimary">Start a conversation</span>
           <span aria-hidden="true">&rarr;</span>
         </a>
-        <a class="btn-ghost" href="#practice">Practice areas</a>
+        <a class="btn-ghost" href="#practice" data-i18n="hero.ctaSecondary">Practice areas</a>
       </div>
     </section>
 
     <section id="practice" class="section container">
       <div class="section-header">
         <span class="section-index">01</span>
-        <h2 class="section-label">Practice Areas</h2>
+        <h2 class="section-label" data-i18n="practice.label">Practice Areas</h2>
       </div>
 
       <div class="practice-grid">
         <article class="card">
-          <p class="item-tag">01 · Environment &amp; Built World</p>
-          <h3 class="item-title">Coastal, Climate &amp; Sustainability AI</h3>
-          <p class="item-body">
+          <p class="item-tag" data-i18n="practice.c1Tag">01 · Environment &amp; Built World</p>
+          <h3 class="item-title" data-i18n="practice.c1Title">Coastal, Climate &amp; Sustainability AI</h3>
+          <p class="item-body" data-i18n="practice.c1Body">
             Computer vision for nearshore and UAV environmental monitoring, physical and catastrophe risk modeling, and structured data mining for corporate sustainability, LEED, and built-environment analytics.
           </p>
         </article>
 
         <article class="card">
-          <p class="item-tag">02 · Science &amp; Human Data</p>
-          <h3 class="item-title">Biomedical, Speech &amp; Multimodal ML</h3>
-          <p class="item-body">
+          <p class="item-tag" data-i18n="practice.c2Tag">02 · Science &amp; Human Data</p>
+          <h3 class="item-title" data-i18n="practice.c2Title">Biomedical, Speech &amp; Multimodal ML</h3>
+          <p class="item-body" data-i18n="practice.c2Body">
             Applied deep learning for genomics and clinical prognosis, automated speech transcription and speaker analytics in noisy real-world environments, and domain-specific multimodal data pipelines.
           </p>
         </article>
 
         <article class="card">
-          <p class="item-tag">03 · Advisory &amp; Prototyping</p>
-          <h3 class="item-title">Research Strategy &amp; Vertical Deployment</h3>
-          <p class="item-body">
+          <p class="item-tag" data-i18n="practice.c3Tag">03 · Advisory &amp; Prototyping</p>
+          <h3 class="item-title" data-i18n="practice.c3Title">Research Strategy &amp; Vertical Deployment</h3>
+          <p class="item-body" data-i18n="practice.c3Body">
             Scoping tractable ML problems, designing statistically sound empirical studies, and building clean vertical software prototypes using open-source and off-the-shelf models for non-hyperscale teams.
           </p>
         </article>
@@ -98,9 +106,9 @@
     <section id="research" class="section container">
       <div class="section-header">
         <span class="section-index">02</span>
-        <h2 class="section-label">Selected Research Foundation</h2>
+        <h2 class="section-label" data-i18n="research.label">Selected Research Foundation</h2>
       </div>
-      <p class="section-intro">
+      <p class="section-intro" data-i18n="research.intro">
         Our methodology draws on peer-reviewed academic work spanning computer vision, risk software, computational biology, speech technology, and sustainability analytics.
       </p>
 
@@ -114,7 +122,7 @@
             <a class="pub-title" href="https://doi.org/10.1371/journal.pone.0360672" target="_blank" rel="noopener noreferrer">
               Rip current detection in nearshore areas through UAV video analysis using optical flow and almost local-isometric embedding techniques on the sphere
             </a>
-            <p class="pub-note">Nearshore computer vision &amp; manifold learning—the research origin behind the RipCurrent AI name.</p>
+            <p class="pub-note" data-i18n="research.p1">Nearshore computer vision &amp; manifold learning—the research origin behind the RipCurrent AI name.</p>
           </div>
         </li>
 
@@ -127,7 +135,7 @@
             <a class="pub-title" href="https://onlinelibrary.wiley.com/doi/10.1002/csr.70257" target="_blank" rel="noopener noreferrer">
               Global Evolution of Social Responsibility in Smart-Service Industries: Insights From a Cross-Sector Hybrid Large Language Models Approach
             </a>
-            <p class="pub-note">Hybrid NLP &amp; LLM analytics over 7,858 global sustainability reports across five major sectors.</p>
+            <p class="pub-note" data-i18n="research.p2">Hybrid NLP &amp; LLM analytics over 7,858 global sustainability reports across five major sectors.</p>
           </div>
         </li>
 
@@ -140,7 +148,7 @@
             <a class="pub-title" href="https://ieeexplore.ieee.org/document/11204438" target="_blank" rel="noopener noreferrer">
               Who Said What (WSW 2.0)? Enhanced Automated Analysis of Preschool Classroom Speech
             </a>
-            <p class="pub-note">End-to-end audio classification &amp; ASR pipeline validated against human experts and scaled across 1,592+ hours of classroom recordings.</p>
+            <p class="pub-note" data-i18n="research.p3">End-to-end audio classification &amp; ASR pipeline validated against human experts and scaled across 1,592+ hours of classroom recordings.</p>
           </div>
         </li>
 
@@ -153,7 +161,7 @@
             <a class="pub-title" href="https://doi.org/10.1016/j.foar.2024.10.002" target="_blank" rel="noopener noreferrer">
               Assessing Sustainable Practices in Architecture: A Data-Driven Analysis of LEED Certification Adoption and Impact in Top Firms (2000–2023)
             </a>
-            <p class="pub-note">Longitudinal built-environment data mining introducing firm-level green building impact metrics.</p>
+            <p class="pub-note" data-i18n="research.p4">Longitudinal built-environment data mining introducing firm-level green building impact metrics.</p>
           </div>
         </li>
 
@@ -166,7 +174,7 @@
             <a class="pub-title" href="https://doi.org/10.1093/bib/bbae544" target="_blank" rel="noopener noreferrer">
               Deep Contrastive Learning for Predicting Cancer Prognosis Using Gene Expression Values
             </a>
-            <p class="pub-note">Representation learning for high-dimensional biomedical transcriptomics and survival modeling.</p>
+            <p class="pub-note" data-i18n="research.p5">Representation learning for high-dimensional biomedical transcriptomics and survival modeling.</p>
           </div>
         </li>
 
@@ -179,7 +187,7 @@
             <a class="pub-title" href="https://onlinelibrary.wiley.com/doi/10.1002/spe.3086" target="_blank" rel="noopener noreferrer">
               Florida Public Hurricane Loss Model: Software System for Insurance Loss Projection
             </a>
-            <p class="pub-note">Production-grade catastrophe risk software engineering for public insurance loss projection.</p>
+            <p class="pub-note" data-i18n="research.p6">Production-grade catastrophe risk software engineering for public insurance loss projection.</p>
           </div>
         </li>
       </ul>
@@ -188,31 +196,31 @@
     <section id="principal" class="section container">
       <div class="section-header">
         <span class="section-index">03</span>
-        <h2 class="section-label">Principal</h2>
+        <h2 class="section-label" data-i18n="principal.label">Principal</h2>
       </div>
 
       <div class="principal-card">
         <div class="principal-meta">
-          <h3 class="principal-name">Anchen Sun, Ph.D.</h3>
-          <p class="principal-role">Founder &amp; Principal</p>
-          <p class="principal-loc">Sunnyvale, California</p>
+          <h3 class="principal-name" data-i18n="principal.name">Anchen Sun, Ph.D.</h3>
+          <p class="principal-role" data-i18n="principal.role">Founder &amp; Principal</p>
+          <p class="principal-loc" data-i18n="principal.loc">Sunnyvale, California</p>
           <div class="principal-links">
-            <a href="https://anchensun.github.io/" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
-            <a href="https://scholar.google.com/citations?user=369nl3gAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar &nearr;</a>
+            <a href="https://anchensun.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="principal.linkHome">Homepage &nearr;</a>
+            <a href="https://scholar.google.com/citations?user=369nl3gAAAAJ" target="_blank" rel="noopener noreferrer" data-i18n="principal.linkScholar">Google Scholar &nearr;</a>
           </div>
         </div>
 
         <div class="principal-bio">
-          <p>
+          <p data-i18n="principal.bio1">
             Anchen Sun holds a Ph.D. and M.S. in Electrical and Computer Engineering and a B.S. in Marine Science and Computer Science (Minor in Mathematics) from the University of Miami. His academic portfolio encompasses 28 peer-reviewed papers, preprints, and conference presentations spanning environmental computer vision, bioinformatics, computational psychology, catastrophe risk modeling, and corporate sustainability analytics.
           </p>
-          <p class="bio-muted">
+          <p class="bio-muted" data-i18n="principal.bio2">
             Recognitions include the Eliahu I. and Joyce Jury Award for Best ECE Graduate (2024), Finalist in the EPIC 2025 Pitch and Innovation Challenge, the CogSci 2025 Disciplinary Diversity &amp; Integration Award, and a University of Miami Frost IDSC Fellowship.
           </p>
           <div class="credentials-row">
-            <span class="cred-pill">Ph.D. ECE · Univ. of Miami</span>
-            <span class="cred-pill">B.S. Marine Science &amp; CS</span>
-            <span class="cred-pill">28 Publications · 230+ Citations</span>
+            <span class="cred-pill" data-i18n="principal.cred1">Ph.D. ECE · Univ. of Miami</span>
+            <span class="cred-pill" data-i18n="principal.cred2">B.S. Marine Science &amp; CS</span>
+            <span class="cred-pill" data-i18n="principal.cred3">28 Publications · 230+ Citations</span>
           </div>
         </div>
       </div>
@@ -221,23 +229,23 @@
     <section id="contact" class="section container contact-section">
       <div class="section-header">
         <span class="section-index">04</span>
-        <h2 class="section-label">Contact</h2>
+        <h2 class="section-label" data-i18n="contact.label">Contact</h2>
       </div>
 
       <div class="contact-inner">
-        <p class="contact-lead">
+        <p class="contact-lead" data-i18n="contact.lead">
           For domain-focused AI research advisory, prototyping, or technical collaboration inquiries:
         </p>
         <div class="contact-row">
           <a id="contact-email" class="contact-email" href="mailto:contact@ripcurrentai.com">
             contact@ripcurrentai.com
           </a>
-          <button id="copy-email" class="copy-btn" type="button" data-email="contact@ripcurrentai.com">
+          <button id="copy-email" class="copy-btn" type="button" data-email="contact@ripcurrentai.com" data-i18n="contact.copy">
             Copy
           </button>
         </div>
 
-        <aside class="independence-note" aria-label="Independence and scope notice">
+        <aside class="independence-note" aria-label="Independence and scope notice" data-i18n-html="contact.notice">
           <strong>Independence &amp; Scope Notice:</strong> RipCurrent AI is an independent advisory practice founded and operated by Anchen Sun in a personal capacity, strictly separate from his full-time employment in software engineering. Practice areas are limited to non-conflicting domain-vertical applied machine learning (environmental sensing, sustainability analytics, biomedical, and speech data) and explicitly exclude cloud infrastructure, large-scale model serving, automated testing or qualification platforms, and general-purpose AI agent tooling. RipCurrent AI is not affiliated with, sponsored by, or endorsed by any current or former employer, and uses no proprietary third-party resources or non-public information.
         </aside>
       </div>
