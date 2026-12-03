@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RipCurrent AI — Applied AI Research &amp; Domain Deployment Advisory</title>
+  <meta name="description" content="RipCurrent AI is an independent applied AI research and domain deployment consultancy founded by Anchen Sun, Ph.D., focused on environmental, scientific, biomedical, and built-environment machine learning." />
+  <meta property="og:title" content="RipCurrent AI" />
+  <meta property="og:description" content="Independent Applied AI Research &amp; Domain Deployment Advisory." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ripcurrentai.com/" />
+  <link rel="canonical" href="https://ripcurrentai.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="current-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="RipCurrent AI Home">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M4 22C9 22 12 17 16 10.5C18.5 6.8 22 6 28 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <path d="M4 27C11 27 14.5 21 19 14C21.5 10.5 24.5 9.5 28 9.5" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">RipCurrent AI</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#practice">Practice</a>
+        <a href="#research">Research</a>
+        <a href="#principal">Principal</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <span class="theme-dot" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Applied AI Research &amp; Domain Deployment</p>
+      <h1 class="hero-title">
+        Domain-grounded AI,<br />
+        from research to <em>real-world use</em>.
+      </h1>
+      <p class="hero-subtitle">
+        RipCurrent AI is an independent advisory practice helping scientific groups, domain startups, and industry teams turn peer-reviewed machine learning into practical, deployable vertical applications—across coastal &amp; environmental sensing, sustainability analytics, speech, and biomedical data.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#contact">
+          Start a conversation
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn-ghost" href="#practice">Practice areas</a>
+      </div>
+    </section>
+
+    <section id="practice" class="section container">
+      <div class="section-header">
+        <span class="section-index">01</span>
+        <h2 class="section-label">Practice Areas</h2>
+      </div>
+
+      <div class="practice-grid">
+        <article class="card">
+          <p class="item-tag">01 · Environment &amp; Built World</p>
+          <h3 class="item-title">Coastal, Climate &amp; Sustainability AI</h3>
+          <p class="item-body">
+            Computer vision for nearshore and UAV environmental monitoring, physical and catastrophe risk modeling, and structured data mining for corporate sustainability, LEED, and built-environment analytics.
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="item-tag">02 · Science &amp; Human Data</p>
+          <h3 class="item-title">Biomedical, Speech &amp; Multimodal ML</h3>
+          <p class="item-body">
+            Applied deep learning for genomics and clinical prognosis, automated speech transcription and speaker analytics in noisy real-world environments, and domain-specific multimodal data pipelines.
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="item-tag">03 · Advisory &amp; Prototyping</p>
+          <h3 class="item-title">Research Strategy &amp; Vertical Deployment</h3>
+          <p class="item-body">
+            Scoping tractable ML problems, designing statistically sound empirical studies, and building clean vertical software prototypes using open-source and off-the-shelf models for non-hyperscale teams.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section container">
+      <div class="section-header">
+        <span class="section-index">02</span>
+        <h2 class="section-label">Selected Research Foundation</h2>
+      </div>
+      <p class="section-intro">
+        Our methodology draws on peer-reviewed academic work spanning computer vision, risk software, computational biology, speech technology, and sustainability analytics.
+      </p>
+
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2026</span>
+            <span class="pub-venue">PLOS ONE</span>
+          </div>
+          <div class="pub-content">
+            <a class="pub-title" href="https://doi.org/10.1371/journal.pone.0360672" target="_blank" rel="noopener noreferrer">
+              Rip current detection in nearshore areas through UAV video analysis using optical flow and almost local-isometric embedding techniques on the sphere
+            </a>
+            <p class="pub-note">Nearshore computer vision &amp; manifold learning—the research origin behind the RipCurrent AI name.</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2026</span>
+            <span class="pub-venue">CSREM</span>
+          </div>
+          <div class="pub-content">
+            <a class="pub-title" href="https://onlinelibrary.wiley.com/doi/10.1002/csr.70257" target="_blank" rel="noopener noreferrer">
+              Global Evolution of Social Responsibility in Smart-Service Industries: Insights From a Cross-Sector Hybrid Large Language Models Approach
+            </a>
+            <p class="pub-note">Hybrid NLP &amp; LLM analytics over 7,858 global sustainability reports across five major sectors.</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2025</span>
+            <span class="pub-venue">IEEE ICDL</span>
+          </div>
+          <div class="pub-content">
+            <a class="pub-title" href="https://ieeexplore.ieee.org/document/11204438" target="_blank" rel="noopener noreferrer">
+              Who Said What (WSW 2.0)? Enhanced Automated Analysis of Preschool Classroom Speech
+            </a>
+            <p class="pub-note">End-to-end audio classification &amp; ASR pipeline validated against human experts and scaled across 1,592+ hours of classroom recordings.</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2025</span>
+            <span class="pub-venue">FoAR</span>
+          </div>
+          <div class="pub-content">
+            <a class="pub-title" href="https://doi.org/10.1016/j.foar.2024.10.002" target="_blank" rel="noopener noreferrer">
+              Assessing Sustainable Practices in Architecture: A Data-Driven Analysis of LEED Certification Adoption and Impact in Top Firms (2000–2023)
+            </a>
+            <p class="pub-note">Longitudinal built-environment data mining introducing firm-level green building impact metrics.</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2024</span>
+            <span class="pub-venue">Briefings in Bioinformatics</span>
+          </div>
+          <div class="pub-content">
+            <a class="pub-title" href="https://doi.org/10.1093/bib/bbae544" target="_blank" rel="noopener noreferrer">
+              Deep Contrastive Learning for Predicting Cancer Prognosis Using Gene Expression Values
+            </a>
+            <p class="pub-note">Representation learning for high-dimensional biomedical transcriptomics and survival modeling.</p>
+          </div>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta">
+            <span class="pub-year">2022</span>
+            <span class="pub-venue">Software: Practice &amp; Experience</span>
+          </div>
+          <div class="pub-content">
+            <a class="pub-title" href="https://onlinelibrary.wiley.com/doi/10.1002/spe.3086" target="_blank" rel="noopener noreferrer">
+              Florida Public Hurricane Loss Model: Software System for Insurance Loss Projection
+            </a>
+            <p class="pub-note">Production-grade catastrophe risk software engineering for public insurance loss projection.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="principal" class="section container">
+      <div class="section-header">
+        <span class="section-index">03</span>
+        <h2 class="section-label">Principal</h2>
+      </div>
+
+      <div class="principal-card">
+        <div class="principal-meta">
+          <h3 class="principal-name">Anchen Sun, Ph.D.</h3>
+          <p class="principal-role">Founder &amp; Principal</p>
+          <p class="principal-loc">Sunnyvale, California</p>
+          <div class="principal-links">
+            <a href="https://anchensun.github.io/" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+            <a href="https://scholar.google.com/citations?user=369nl3gAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar &nearr;</a>
+          </div>
+        </div>
+
+        <div class="principal-bio">
+          <p>
+            Anchen Sun holds a Ph.D. and M.S. in Electrical and Computer Engineering and a B.S. in Marine Science and Computer Science (Minor in Mathematics) from the University of Miami. His academic portfolio encompasses 28 peer-reviewed papers, preprints, and conference presentations spanning environmental computer vision, bioinformatics, computational psychology, catastrophe risk modeling, and corporate sustainability analytics.
+          </p>
+          <p class="bio-muted">
+            Recognitions include the Eliahu I. and Joyce Jury Award for Best ECE Graduate (2024), Finalist in the EPIC 2025 Pitch and Innovation Challenge, the CogSci 2025 Disciplinary Diversity &amp; Integration Award, and a University of Miami Frost IDSC Fellowship.
+          </p>
+          <div class="credentials-row">
+            <span class="cred-pill">Ph.D. ECE · Univ. of Miami</span>
+            <span class="cred-pill">B.S. Marine Science &amp; CS</span>
+            <span class="cred-pill">28 Publications · 230+ Citations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-section">
+      <div class="section-header">
+        <span class="section-index">04</span>
+        <h2 class="section-label">Contact</h2>
+      </div>
+
+      <div class="contact-inner">
+        <p class="contact-lead">
+          For domain-focused AI research advisory, prototyping, or technical collaboration inquiries:
+        </p>
+        <div class="contact-row">
+          <a id="contact-email" class="contact-email" href="mailto:contact@ripcurrentai.com">
+            contact@ripcurrentai.com
+          </a>
+          <button id="copy-email" class="copy-btn" type="button" data-email="contact@ripcurrentai.com">
+            Copy
+          </button>
+        </div>
+
+        <aside class="independence-note" aria-label="Independence and scope notice">
+          <strong>Independence &amp; Scope Notice:</strong> RipCurrent AI is an independent advisory practice founded and operated by Anchen Sun in a personal capacity, strictly separate from his full-time employment in software engineering. Practice areas are limited to non-conflicting domain-vertical applied machine learning (environmental sensing, sustainability analytics, biomedical, and speech data) and explicitly exclude cloud infrastructure, large-scale model serving, automated testing or qualification platforms, and general-purpose AI agent tooling. RipCurrent AI is not affiliated with, sponsored by, or endorsed by any current or former employer, and uses no proprietary third-party resources or non-public information.
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <span>&copy; <span id="year">2026</span> RipCurrent AI</span>
+      <span class="footer-domain">ripcurrentai.com</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
