@@ -54,15 +54,22 @@ body {
   overflow-x: hidden;
 }
 
+html[lang="zh-CN"] {
+  line-break: strict;
+  hanging-punctuation: allow-end;
+}
+
 html[lang="zh-CN"] body {
-  line-height: 1.75;
+  line-height: 1.78;
 }
 
 html[lang="zh-CN"] .hero-title {
   font-family: "Noto Serif SC", "Songti SC", "Instrument Serif", Georgia, serif;
-  font-size: clamp(2.25rem, 5.2vw, 3.65rem);
-  line-height: 1.24;
-  max-width: 18ch;
+  font-weight: 500;
+  font-size: clamp(2.15rem, 4.8vw, 3.5rem);
+  line-height: 1.28;
+  letter-spacing: 0.01em;
+  max-width: none;
 }
 
 html[lang="zh-CN"] .hero-title em {
@@ -72,7 +79,61 @@ html[lang="zh-CN"] .hero-title em {
 
 html[lang="zh-CN"] .principal-name {
   font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
-  font-size: 1.72rem;
+  font-weight: 500;
+  font-size: 1.68rem;
+  letter-spacing: 0.02em;
+}
+
+html[lang="zh-CN"] .hero-subtitle,
+html[lang="zh-CN"] .section-intro,
+html[lang="zh-CN"] .item-body,
+html[lang="zh-CN"] .pub-note,
+html[lang="zh-CN"] .principal-bio p,
+html[lang="zh-CN"] .contact-lead {
+  font-weight: 400;
+}
+
+html[lang="zh-CN"] .nav a,
+html[lang="zh-CN"] .btn-primary,
+html[lang="zh-CN"] .item-title {
+  letter-spacing: 0.01em;
+}
+
+html[lang="zh-CN"] .item-title {
+  line-height: 1.42;
+  text-wrap: balance;
+}
+
+html[lang="zh-CN"] .eyebrow,
+html[lang="zh-CN"] .section-label,
+html[lang="zh-CN"] .item-tag,
+html[lang="zh-CN"] .principal-loc,
+html[lang="zh-CN"] .principal-links a,
+html[lang="zh-CN"] .cred-pill,
+html[lang="zh-CN"] .copy-btn {
+  font-family: "IBM Plex Mono", "Noto Sans SC", "PingFang SC", sans-serif;
+}
+
+html[lang="zh-CN"] .eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+html[lang="zh-CN"] .section-label {
+  font-size: 0.84rem;
+  letter-spacing: 0.08em;
+}
+
+html[lang="zh-CN"] .item-tag,
+html[lang="zh-CN"] .cred-pill,
+html[lang="zh-CN"] .principal-loc,
+html[lang="zh-CN"] .principal-links a {
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+}
+
+html[lang="zh-CN"] .independence-note {
+  line-height: 1.82;
 }
 
 #current-canvas {
