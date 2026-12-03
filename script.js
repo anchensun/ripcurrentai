@@ -9,7 +9,7 @@
       htmlLang: "en",
       pageTitle: "RipCurrent AI — Applied AI Research & Domain Deployment Advisory",
       metaDesc:
-        "RipCurrent AI is an independent applied AI research and domain deployment consultancy founded by Anchen Sun, Ph.D., focused on environmental, scientific, biomedical, and built-environment machine learning.",
+        "RipCurrent AI is an independent applied AI research and domain deployment consultancy founded by Anchen Sun, Ph.D., focused on management science & corporate analytics, environmental sensing, speech, and biomedical machine learning.",
       "nav.practice": "Practice",
       "nav.research": "Research",
       "nav.principal": "Principal",
@@ -17,29 +17,33 @@
       "hero.eyebrow": "Applied AI Research & Domain Deployment",
       "hero.title": "Domain-grounded AI,<br />from research to <em>real-world use</em>.",
       "hero.subtitle":
-        "RipCurrent AI is an independent advisory practice helping scientific groups, domain startups, and industry teams turn peer-reviewed machine learning into practical, deployable vertical applications—across coastal & environmental sensing, sustainability analytics, speech, and biomedical data.",
+        "RipCurrent AI is an independent advisory practice helping academic groups, domain startups, and industry teams turn peer-reviewed machine learning into practical, deployable vertical applications—across management science & corporate analytics, environmental sensing, speech, and biomedical data.",
       "hero.ctaPrimary": "Start a conversation",
       "hero.ctaSecondary": "Practice areas",
       "practice.label": "Practice Areas",
-      "practice.c1Tag": "01 · Environment & Built World",
-      "practice.c1Title": "Coastal, Climate & Sustainability AI",
+      "practice.c1Tag": "01 · Management & Governance",
+      "practice.c1Title": "AI for Management Science & Corporate Analytics",
       "practice.c1Body":
-        "Computer vision for nearshore and UAV environmental monitoring, physical and catastrophe risk modeling, and structured data mining for corporate sustainability, LEED, and built-environment analytics.",
-      "practice.c2Tag": "02 · Science & Human Data",
-      "practice.c2Title": "Biomedical, Speech & Multimodal ML",
+        "Corporate disclosure and ESG analytics, strategic management and operations decision modeling, market and stakeholder text mining, and knowledge-driven intelligence—grounded in ongoing academic collaborations with scholars at Shanghai Jiao Tong University’s Antai College of Economics and Management (SJTU Antai).",
+      "practice.c2Tag": "02 · Natural & Built Environment",
+      "practice.c2Title": "Coastal, Climate & Sustainability AI",
       "practice.c2Body":
-        "Applied deep learning for genomics and clinical prognosis, automated speech transcription and speaker analytics in noisy real-world environments, and domain-specific multimodal data pipelines.",
-      "practice.c3Tag": "03 · Advisory & Prototyping",
-      "practice.c3Title": "Research Strategy & Vertical Deployment",
+        "Computer vision for nearshore and UAV environmental monitoring, physical and catastrophe risk modeling, and structured data mining for LEED certification and built-environment sustainability analytics.",
+      "practice.c3Tag": "03 · Life Sciences & Behavioral Data",
+      "practice.c3Title": "Biomedical, Speech & Multimodal ML",
       "practice.c3Body":
-        "Scoping tractable ML problems, designing statistically sound empirical studies, and building clean vertical software prototypes using open-source and off-the-shelf models for non-hyperscale teams.",
+        "Applied deep learning for genomics and clinical prognosis, automated speech transcription and speaker analytics in noisy real-world environments, and domain-specific multimodal data pipelines.",
+      "practice.c4Tag": "04 · Advisory & Prototyping",
+      "practice.c4Title": "Research Strategy & Vertical Deployment",
+      "practice.c4Body":
+        "Scoping tractable ML problems, designing statistically sound empirical studies, and building clean vertical software prototypes using open-source and off-the-shelf models for small-to-midsize technical and research teams.",
       "research.label": "Selected Research Foundation",
       "research.intro":
-        "Our methodology draws on peer-reviewed academic work spanning computer vision, risk software, computational biology, speech technology, and sustainability analytics.",
+        "Our methodology draws on peer-reviewed academic work spanning management analytics, computer vision, risk software, computational biology, speech technology, and sustainability disclosure.",
       "research.p1":
         "Nearshore computer vision & manifold learning—the research origin behind the RipCurrent AI name.",
       "research.p2":
-        "Hybrid NLP & LLM analytics over 7,858 global sustainability reports across five major sectors.",
+        "Joint management research with SJTU Antai scholars—hybrid NLP & LLM analytics across 7,858 global corporate sustainability reports in five major sectors.",
       "research.p3":
         "End-to-end audio classification & ASR pipeline validated against human experts and scaled across 1,592+ hours of classroom recordings.",
       "research.p4":
@@ -48,6 +52,8 @@
         "Representation learning for high-dimensional biomedical transcriptomics and survival modeling.",
       "research.p6":
         "Production-grade catastrophe risk software engineering for public insurance loss projection.",
+      "research.p7":
+        "Management analytics collaboration with SJTU Antai scholars developing data-mining methods and strategic models for corporate ESG evolution.",
       "principal.label": "Principal",
       "principal.name": "Anchen Sun, Ph.D.",
       "principal.role": "Founder & Principal",
@@ -55,7 +61,7 @@
       "principal.linkHome": "Homepage ↗",
       "principal.linkScholar": "Google Scholar ↗",
       "principal.bio1":
-        "Anchen Sun holds a Ph.D. and M.S. in Electrical and Computer Engineering and a B.S. in Marine Science and Computer Science (Minor in Mathematics) from the University of Miami. His academic portfolio encompasses 28 peer-reviewed papers, preprints, and conference presentations spanning environmental computer vision, bioinformatics, computational psychology, catastrophe risk modeling, and corporate sustainability analytics.",
+        "Anchen Sun holds a Ph.D. and M.S. in Electrical and Computer Engineering and a B.S. in Marine Science and Computer Science (Minor in Mathematics) from the University of Miami. His academic portfolio encompasses 28 peer-reviewed papers, preprints, and conference presentations spanning management analytics—in long-standing collaboration with scholars at SJTU Antai College of Economics and Management—as well as environmental computer vision, bioinformatics, computational psychology, and catastrophe risk modeling.",
       "principal.bio2":
         "Recognitions include the Eliahu I. and Joyce Jury Award for Best ECE Graduate (2024), Finalist in the EPIC 2025 Pitch and Innovation Challenge, the CogSci 2025 Disciplinary Diversity & Integration Award, and a University of Miami Frost IDSC Fellowship.",
       "principal.cred1": "Ph.D. ECE · Univ. of Miami",
@@ -67,13 +73,13 @@
       "contact.copy": "Copy",
       "contact.copied": "Copied",
       "contact.notice":
-        "<strong>Independence &amp; Scope Notice:</strong> RipCurrent AI is an independent advisory practice founded and operated by Anchen Sun in a personal capacity, strictly separate from his full-time employment in software engineering. Practice areas are limited to non-conflicting domain-vertical applied machine learning (environmental sensing, sustainability analytics, biomedical, and speech data) and explicitly exclude cloud infrastructure, large-scale model serving, automated testing or qualification platforms, and general-purpose AI agent tooling. RipCurrent AI is not affiliated with, sponsored by, or endorsed by any current or former employer, and uses no proprietary third-party resources or non-public information."
+        "<strong>Independence &amp; Scope Notice:</strong> RipCurrent AI is an independent advisory practice founded and operated by Anchen Sun in a personal capacity, strictly separate from his full-time employment in software engineering. Practice areas are limited to non-conflicting domain-vertical applied machine learning (management science &amp; corporate analytics, environmental sensing, sustainability data, biomedical, and speech analytics) and explicitly exclude cloud infrastructure, large-scale model serving, automated testing or qualification platforms, and general-purpose AI agent tooling. RipCurrent AI is not affiliated with, sponsored by, or endorsed by any current or former employer or academic institution, and uses no proprietary third-party resources or non-public information."
     },
     zh: {
       htmlLang: "zh-CN",
       pageTitle: "RipCurrent AI — 应用 AI 研究与垂直领域落地咨询",
       metaDesc:
-        "RipCurrent AI 是由孙安辰博士创立的独立应用 AI 研究与垂直领域落地咨询机构，专注环境感知、建成环境与可持续发展、生物医学及语音领域的机器学习研究与原型部署。",
+        "RipCurrent AI 是由孙安辰博士创立的独立应用 AI 研究与垂直领域落地咨询机构，专注管理科学与企业分析、环境感知、建成环境与可持续发展、生物医学及语音领域的机器学习研究与原型部署。",
       "nav.practice": "业务领域",
       "nav.research": "研究基础",
       "nav.principal": "首席顾问",
@@ -81,29 +87,33 @@
       "hero.eyebrow": "应用 AI 研究与垂直领域落地",
       "hero.title": "植根专业领域，<br />让 AI 从研究走向<em>真实应用</em>。",
       "hero.subtitle":
-        "RipCurrent AI 是一家独立运营的应用 AI 咨询机构，协助科研团队、垂直领域初创企业与行业团队，将经同行评议的机器学习方法转化为务实、可部署的专业应用——聚焦海岸与环境感知、可持续发展数据分析、语音及生物医学等领域。",
+        "RipCurrent AI 是一家独立运营的应用 AI 咨询机构，协助科研团队、垂直领域初创企业与行业团队，将经同行评议的机器学习方法转化为务实、可部署的专业应用——聚焦管理科学与企业分析、海岸与环境感知、语音及生物医学等领域。",
       "hero.ctaPrimary": "联系洽谈",
       "hero.ctaSecondary": "了解业务领域",
       "practice.label": "业务领域",
-      "practice.c1Tag": "01 · 自然与建成环境",
-      "practice.c1Title": "海岸、气候与可持续发展 AI",
+      "practice.c1Tag": "01 · 管理科学与公司治理",
+      "practice.c1Title": "管理科学、公司治理与企业分析 AI",
       "practice.c1Body":
-        "面向近岸与无人机环境监测的计算机视觉、物理与巨灾风险建模，以及针对企业可持续发展、LEED 绿色建筑与建成环境分析的结构化数据挖掘。",
-      "practice.c2Tag": "02 · 生命科学与行为数据",
-      "practice.c2Title": "生物医学、语音与多模态机器学习",
+        "依托与上海交通大学安泰经济与管理学院（SJTU Antai）学者长期合作形成的学术研究基础，提供企业 ESG 与信息披露分析、战略与运营决策建模、市场与利益相关方文本挖掘及知识管理驱动的智能分析落地。",
+      "practice.c2Tag": "02 · 自然与建成环境",
+      "practice.c2Title": "海岸、气候与可持续发展 AI",
       "practice.c2Body":
-        "面向基因组学与临床预后的应用深度学习、真实噪声环境下的自动语音转写与说话人分析，以及针对特定领域的多模态数据处理流水线。",
-      "practice.c3Tag": "03 · 咨询与原型开发",
-      "practice.c3Title": "研究策略与垂直应用部署",
+        "面向近岸与无人机环境监测的计算机视觉、物理与巨灾风险建模，以及针对 LEED 绿色建筑认证与建成环境可持续发展分析的结构化数据挖掘。",
+      "practice.c3Tag": "03 · 生命科学与行为数据",
+      "practice.c3Title": "生物医学、语音与多模态机器学习",
       "practice.c3Body":
+        "面向基因组学与临床预后的应用深度学习、真实噪声环境下的自动语音转写与说话人分析，以及针对特定领域的多模态数据处理流水线。",
+      "practice.c4Tag": "04 · 咨询与原型开发",
+      "practice.c4Title": "研究策略与垂直应用部署",
+      "practice.c4Body":
         "协助中小规模技术与研究团队界定切实可解的机器学习问题、设计严谨的统计实证研究方案，并依托开源与成熟现成模型，构建结构清晰的垂直应用软件原型。",
       "research.label": "代表性研究基础",
       "research.intro":
-        "我们的方法论植根于多项经同行评议的学术研究，涵盖计算机视觉、风险建模软件、计算生物学、语音技术与可持续发展数据分析等领域。",
+        "我们的方法论植根于多项经同行评议的学术研究，涵盖管理分析与公司治理、计算机视觉、风险建模软件、计算生物学、语音技术与可持续发展信息披露等领域。",
       "research.p1":
         "基于近岸无人机视频的离岸流检测与球面流形学习——也是 RipCurrent AI 品牌名称的学术渊源。",
       "research.p2":
-        "结合自然语言处理与大语言模型，对覆盖五大行业的 7,858 份全球可持续发展报告进行跨行业演化分析。",
+        "与上海交通大学安泰经济与管理学院学者合作的管理学研究，结合自然语言处理与大语言模型，对覆盖五大行业的 7,858 份全球企业可持续发展报告开展跨行业演化分析。",
       "research.p3":
         "端到端音频分类与自动语音识别（ASR）流程，经人工专家验证，并规模化应用于超过 1,592 小时的真实课堂录音。",
       "research.p4":
@@ -112,6 +122,8 @@
         "面向高维生物医学转录组学的表征学习与癌症生存预后建模。",
       "research.p6":
         "服务于公共保险损失预测的巨灾风险软件工程，构建可实际投产的飓风损失评估系统。",
+      "research.p7":
+        "与上海交通大学安泰经济与管理学院学者合作的管理分析研究，构建面向企业 ESG 报告演化趋势的数据挖掘方法与战略分析模型。",
       "principal.label": "首席顾问",
       "principal.name": "孙安辰博士",
       "principal.role": "创始人兼首席顾问",
@@ -119,7 +131,7 @@
       "principal.linkHome": "个人学术主页 ↗",
       "principal.linkScholar": "Google Scholar ↗",
       "principal.bio1":
-        "孙安辰获迈阿密大学电气与计算机工程博士与硕士学位，以及海洋科学与计算机科学双专业学士学位（辅修数学）。其学术成果涵盖同行评议论文、预印本及会议报告共 28 项，研究领域涉及环境计算机视觉、生物信息学、计算心理学、巨灾风险建模与企业可持续发展数据分析。",
+        "孙安辰获迈阿密大学电气与计算机工程博士与硕士学位，以及海洋科学与计算机科学双专业学士学位（辅修数学）。其学术成果涵盖同行评议论文、预印本及会议报告共 28 项，与上海交通大学安泰经济与管理学院学者长期合作开展管理科学与企业分析研究，研究方向亦涉及环境计算机视觉、生物信息学、计算心理学与巨灾风险建模。",
       "principal.bio2":
         "曾获多项学术与创新荣誉，包括 2024 年迈阿密大学电气与计算机工程系最佳研究生奖（Eliahu I. and Joyce Jury Award）、EPIC 2025 路演与创新挑战赛决赛入围、CogSci 2025 学科多样性与融合奖，以及迈阿密大学 Frost 数据科学与计算研究所研究奖学金（IDSC Fellowship）。",
       "principal.cred1": "迈阿密大学 ECE 博士",
@@ -131,7 +143,7 @@
       "contact.copy": "复制",
       "contact.copied": "已复制",
       "contact.notice":
-        "<strong>独立性与业务范围声明：</strong>RipCurrent AI 系孙安辰以个人身份独立创立并运营的咨询机构，与其全职软件工程工作完全分离。业务范围严格限定于无利益冲突的垂直领域应用机器学习研究与咨询（包括环境感知、可持续发展数据分析、生物医学及语音数据），明确排除云基础设施、大规模模型推理服务、自动化测试或资质认证平台，以及通用 AI Agent 工具链。本机构与任何现任或前任雇主均无隶属、赞助或背书关系，亦不使用任何第三方专有资源或非公开信息。"
+        "<strong>独立性与业务范围声明：</strong>RipCurrent AI 系孙安辰以个人身份独立创立并运营的咨询机构，与其全职软件工程工作完全分离。业务范围严格限定于无利益冲突的垂直领域应用机器学习研究与咨询（包括管理科学与企业数据分析、环境感知、可持续发展数据、生物医学及语音数据），明确排除云基础设施、大规模模型推理服务、自动化测试或资质认证平台，以及通用 AI Agent 工具链。本机构与任何现任或前任雇主及合作高校均无隶属、赞助或背书关系，亦不使用任何第三方专有资源或非公开信息。"
     }
   };
 
